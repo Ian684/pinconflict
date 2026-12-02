@@ -33,9 +33,11 @@ Session-local validation ran on Linux with Python 3.12.3:
 | `git diff --cached --check` | Passed for the complete staged change set, including this report. |
 
 The six GitHub Actions jobs are configured for Ubuntu, Windows, and macOS with
-Python 3.10 and 3.13. Their results, run URL, and commit SHA are **pending
-observation**; no remote CI success is claimed here. Update this report with
-the actual run result before requesting review.
+Python 3.10 and 3.13. [Run 46868372462](https://github.com/Ian684/pinconflict/actions/runs/46868372462)
+completed successfully on commit
+`d1c13ccc2a8dcfdd9bbe704c9337caf437ee9b69`: all six jobs passed, including
+the unittest suite and compilation step in every matrix entry. This is the
+observed hosted run; no approval or external blocker remained.
 
 ## Acceptance-test mapping
 
@@ -92,4 +94,4 @@ Vivado, FPGA board, hardware validation, or release was used or claimed.
 - [x] Add the six-job GitHub-hosted CI matrix with read-only contents permission.
 - [x] Complete README, MIT license, changelog, and implementation report.
 - [x] Do not merge, tag, or publish a release.
-- [ ] Observe and record all six remote GitHub Actions results before review.
+- [x] Observe and record all six remote GitHub Actions results before review.
