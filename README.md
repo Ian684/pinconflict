@@ -1,3 +1,7 @@
+<!-- banner:start -->
+<p align="center"><img src="docs/images/banner.png" alt="pinconflict" width="100%"></p>
+<!-- banner:end -->
+
 # PinConflict
 
 PinConflict is a dependency-free Python command-line checker for a deliberately
@@ -5,6 +9,32 @@ narrow, literal subset of FPGA XDC pin constraints. It finds textual conflicts
 and unsupported lines without executing Tcl or changing the input. Its
 diagnostics are evidence about the text, not a prediction of Vivado's effective
 constraint behavior or proof of electrical safety.
+
+<!-- glance:start -->
+## At a glance
+
+![pinconflict terminal demo](docs/images/demo.gif)
+
+### Quick start
+
+```sh
+git clone https://github.com/Ian684/pinconflict.git
+cd pinconflict
+python pinconflict.py examples/clean.xdc
+python pinconflict.py examples/conflicts.xdc --format json
+```
+
+### Architecture
+
+![pinconflict architecture](docs/images/architecture.svg)
+
+### Example results
+
+![Every finding in `examples/conflicts.xdc`, with its source lines.](docs/images/results.svg)
+
+*Every finding in `examples/conflicts.xdc`, with its source lines. Generated from the tool's own output on the bundled examples.*
+
+<!-- glance:end -->
 
 ## Requirements and usage
 

@@ -1,0 +1,39 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1097' height='239' viewBox='0 0 1097 239' role='img'>
+<defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#8a8984'/></marker></defs>
+<rect width='1097' height='239' rx='12' fill='#fcfcfb' stroke='#e6e5e1'/>
+<text x='24' y='38' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='18' font-weight='600' fill='#0b0b0b'>pinconflict.py — read-only XDC checker</text>
+<rect x='24' y='70' width='189' height='105' rx='10' fill='#f0efec' stroke='#b4b2a9' stroke-width='1.5'/>
+<text x='118.5' y='94' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13.5' font-weight='600' fill='#0b0b0b' text-anchor='middle'>constraints .xdc</text>
+<text x='118.5' y='116' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>one local UTF-8 file</text>
+<text x='118.5' y='133' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>never executed as Tcl</text>
+<rect x='239' y='70' width='189' height='105' rx='10' fill='#e3eefb' stroke='#2a78d6' stroke-width='1.5'/>
+<text x='333.5' y='94' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13.5' font-weight='600' fill='#0b0b0b' text-anchor='middle'>Line grammar</text>
+<text x='333.5' y='116' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>set_property / -dict</text>
+<text x='333.5' y='133' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>get_ports {bit}</text>
+<text x='333.5' y='150' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>else UNSUPPORTED_SYNTAX</text>
+<line x1='215' y1='122.5' x2='236' y2='122.5' stroke='#8a8984' stroke-width='1.6' marker-end='url(#a)'/>
+<rect x='454' y='70' width='189' height='105' rx='10' fill='#e3eefb' stroke='#2a78d6' stroke-width='1.5'/>
+<text x='548.5' y='94' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13.5' font-weight='600' fill='#0b0b0b' text-anchor='middle'>Assignment index</text>
+<text x='548.5' y='116' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>(port, property,</text>
+<text x='548.5' y='133' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'> value, line)</text>
+<text x='548.5' y='150' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>order-independent</text>
+<line x1='430' y1='122.5' x2='451' y2='122.5' stroke='#8a8984' stroke-width='1.6' marker-end='url(#a)'/>
+<rect x='669' y='70' width='189' height='105' rx='10' fill='#e3eefb' stroke='#2a78d6' stroke-width='1.5'/>
+<text x='763.5' y='94' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13.5' font-weight='600' fill='#0b0b0b' text-anchor='middle'>Six rules</text>
+<text x='763.5' y='116' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>PIN_COLLISION · PORT_PIN</text>
+<text x='763.5' y='133' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>IOSTANDARD_CONFLICT</text>
+<text x='763.5' y='150' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>DUPLICATE · MISSING_IOSTD</text>
+<line x1='645' y1='122.5' x2='666' y2='122.5' stroke='#8a8984' stroke-width='1.6' marker-end='url(#a)'/>
+<rect x='884' y='70' width='189' height='105' rx='10' fill='#e6f5ee' stroke='#1baf7a' stroke-width='1.5'/>
+<text x='978.5' y='94' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13.5' font-weight='600' fill='#0b0b0b' text-anchor='middle'>Report + exit</text>
+<text x='978.5' y='116' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>text | JSON</text>
+<text x='978.5' y='133' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>0 clean · 1 findings</text>
+<text x='978.5' y='150' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>2 input error</text>
+<line x1='860' y1='122.5' x2='881' y2='122.5' stroke='#8a8984' stroke-width='1.6' marker-end='url(#a)'/>
+<rect x='24' y='207' width='14' height='12' rx='3' fill='#f0efec' stroke='#b4b2a9'/>
+<text x='44' y='217' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e'>input</text>
+<rect x='99' y='207' width='14' height='12' rx='3' fill='#e3eefb' stroke='#2a78d6'/>
+<text x='119' y='217' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e'>core module</text>
+<rect x='216' y='207' width='14' height='12' rx='3' fill='#e6f5ee' stroke='#1baf7a'/>
+<text x='236' y='217' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e'>output</text>
+</svg>
