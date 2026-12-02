@@ -1,0 +1,17 @@
+{
+  "total_lines": 11,
+  "assignments": 10,
+  "ports_checked": 4,
+  "unsupported_lines": 1,
+  "complete": false,
+  "errors": 3,
+  "warnings": 3,
+  "diagnostics": [
+    {"code":"IOSTANDARD_CONFLICT","severity":"error","ports":["LED0"],"property":"IOSTANDARD","values":["LVCMOS18","LVCMOS33"],"lines":[2,5],"occurrences":2},
+    {"code":"PIN_COLLISION","severity":"error","ports":["LED0","LED1"],"property":"PACKAGE_PIN","values":["A1"],"lines":[2,3,6],"occurrences":3},
+    {"code":"PORT_PIN_CONFLICT","severity":"error","ports":["LED0"],"property":"PACKAGE_PIN","values":["A1","B2"],"lines":[2,4],"occurrences":2},
+    {"code":"DUPLICATE_ASSIGNMENT","severity":"warning","ports":["LED1"],"property":"PACKAGE_PIN","values":["A1"],"lines":[3,6],"occurrences":2},
+    {"code":"MISSING_IOSTANDARD","severity":"warning","ports":["LED1"],"property":"PACKAGE_PIN","values":["A1"],"lines":[3,6],"occurrences":2},
+    {"code":"UNSUPPORTED_SYNTAX","severity":"warning","ports":[],"property":null,"values":[],"lines":[10],"occurrences":1}
+  ]
+}
