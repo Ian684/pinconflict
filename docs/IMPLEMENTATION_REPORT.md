@@ -37,14 +37,20 @@ Python 3.10 and 3.13. [Run 46868372462](https://github.com/Ian684/pinconflict/ac
 completed successfully on commit
 `d1c13ccc2a8dcfdd9bbe704c9337caf437ee9b69`: all six jobs passed, including
 the unittest suite and compilation step in every matrix entry. The subsequent
-report-only commit is `7179ffc42943f8fe62867296c8be8337a9626ec2`. GitHub
-Actions runs [46868612556](https://github.com/Ian684/pinconflict/actions/runs/46868612556)
-(push) and [46868399129](https://github.com/Ian684/pinconflict/actions/runs/46868399129)
-(pull request) for the closeout update both concluded `action_required` with
-zero jobs; `gh pr checks` reported no checks. GitHub exposed no more specific
-reason in the run details. Thus, six hosted jobs passed for the unchanged
-implementation, but CI has not rerun for the final report-only commit. The PR
-remains a draft; no final review is requested while this status is unresolved.
+report-only closeout updates have not rerun the matrix. On update
+`7179ffc42943f8fe62867296c8be8337a9626ec2`, push run
+[46868612556](https://github.com/Ian684/pinconflict/actions/runs/46868612556)
+and pull-request run
+[46868624736](https://github.com/Ian684/pinconflict/actions/runs/46868624736)
+concluded `action_required` with zero jobs. The next observed closeout revision,
+`a037d6fb851716343a04750af8917e873ac64d54`, produced the same result for push
+run [46868744083](https://github.com/Ian684/pinconflict/actions/runs/46868744083)
+and pull-request run
+[46868753111](https://github.com/Ian684/pinconflict/actions/runs/46868753111).
+The PR check list was empty and GitHub exposed no more specific reason in the
+run details. Therefore, six hosted jobs passed for the unchanged implementation,
+but GitHub has not run jobs for the report-only closeout updates. The PR remains
+a draft; no final review is requested while this status is unresolved.
 
 ## Acceptance-test mapping
 
@@ -102,4 +108,4 @@ Vivado, FPGA board, hardware validation, or release was used or claimed.
 - [x] Complete README, MIT license, changelog, and implementation report.
 - [x] Do not merge, tag, or publish a release.
 - [x] Observe and record all six successful remote jobs for the implementation commit.
-- [ ] Resolve `action_required` on the final report-only commit and confirm checks before review.
+- [ ] Resolve the GitHub `action_required` state and obtain checks on the PR head before review.
