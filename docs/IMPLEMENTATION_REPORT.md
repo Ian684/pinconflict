@@ -36,8 +36,15 @@ The six GitHub Actions jobs are configured for Ubuntu, Windows, and macOS with
 Python 3.10 and 3.13. [Run 46868372462](https://github.com/Ian684/pinconflict/actions/runs/46868372462)
 completed successfully on commit
 `d1c13ccc2a8dcfdd9bbe704c9337caf437ee9b69`: all six jobs passed, including
-the unittest suite and compilation step in every matrix entry. This is the
-observed hosted run; no approval or external blocker remained.
+the unittest suite and compilation step in every matrix entry. The subsequent
+report-only commit is `7179ffc42943f8fe62867296c8be8337a9626ec2`. GitHub
+Actions runs [46868612556](https://github.com/Ian684/pinconflict/actions/runs/46868612556)
+(push) and [46868399129](https://github.com/Ian684/pinconflict/actions/runs/46868399129)
+(pull request) for the closeout update both concluded `action_required` with
+zero jobs; `gh pr checks` reported no checks. GitHub exposed no more specific
+reason in the run details. Thus, six hosted jobs passed for the unchanged
+implementation, but CI has not rerun for the final report-only commit. The PR
+remains a draft; no final review is requested while this status is unresolved.
 
 ## Acceptance-test mapping
 
@@ -94,4 +101,5 @@ Vivado, FPGA board, hardware validation, or release was used or claimed.
 - [x] Add the six-job GitHub-hosted CI matrix with read-only contents permission.
 - [x] Complete README, MIT license, changelog, and implementation report.
 - [x] Do not merge, tag, or publish a release.
-- [x] Observe and record all six remote GitHub Actions results before review.
+- [x] Observe and record all six successful remote jobs for the implementation commit.
+- [ ] Resolve `action_required` on the final report-only commit and confirm checks before review.
